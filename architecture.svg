@@ -1,0 +1,95 @@
+<svg viewBox="0 0 1200 760" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect width="1200" height="760" fill="#0a0e13"/>
+  <text x="600" y="45" text-anchor="middle" fill="#ffb020" font-size="26" font-weight="bold">SENTINEL-OS — Compound Risk Intelligence Architecture</text>
+  <text x="600" y="70" text-anchor="middle" fill="#7c8b9b" font-size="13">AI-Powered Industrial Safety Intelligence for Zero-Harm Operations</text>
+
+  <!-- Data Sources -->
+  <g>
+    <rect x="40" y="110" width="220" height="160" rx="10" fill="#111720" stroke="#233040"/>
+    <text x="150" y="135" text-anchor="middle" fill="#4fc3ff" font-size="14" font-weight="bold">Data Sources</text>
+    <text x="55" y="165" fill="#e7edf3" font-size="12">• IoT Gas / Temp / Pressure Sensors</text>
+    <text x="55" y="190" fill="#e7edf3" font-size="12">• SCADA Process Data</text>
+    <text x="55" y="215" fill="#e7edf3" font-size="12">• Permit-to-Work System</text>
+    <text x="55" y="240" fill="#e7edf3" font-size="12">• CCTV Feeds / Shift Logs</text>
+  </g>
+
+  <!-- Ingestion -->
+  <g>
+    <rect x="330" y="110" width="220" height="160" rx="10" fill="#111720" stroke="#233040"/>
+    <text x="440" y="135" text-anchor="middle" fill="#4fc3ff" font-size="14" font-weight="bold">Ingestion &amp; Fusion</text>
+    <text x="345" y="165" fill="#e7edf3" font-size="12">• Real-time stream normalization</text>
+    <text x="345" y="190" fill="#e7edf3" font-size="12">• Time-series store</text>
+    <text x="345" y="215" fill="#e7edf3" font-size="12">• Knowledge graph (equipment-</text>
+    <text x="345" y="235" fill="#e7edf3" font-size="12">  permit-risk relationships)</text>
+  </g>
+
+  <!-- Multi-Agent Layer -->
+  <g>
+    <rect x="620" y="100" width="540" height="220" rx="10" fill="#111720" stroke="#ffb020"/>
+    <text x="890" y="125" text-anchor="middle" fill="#ffb020" font-size="14" font-weight="bold">Multi-Agent Compound Risk Engine</text>
+
+    <rect x="635" y="140" width="150" height="50" rx="8" fill="#151d28" stroke="#233040"/>
+    <text x="710" y="170" text-anchor="middle" fill="#e7edf3" font-size="11">GasCorrelationAgent</text>
+
+    <rect x="795" y="140" width="150" height="50" rx="8" fill="#151d28" stroke="#233040"/>
+    <text x="870" y="170" text-anchor="middle" fill="#e7edf3" font-size="11">PermitCrossCheckAgent</text>
+
+    <rect x="955" y="140" width="190" height="50" rx="8" fill="#151d28" stroke="#233040"/>
+    <text x="1050" y="170" text-anchor="middle" fill="#e7edf3" font-size="11">ShiftPatternAgent</text>
+
+    <rect x="635" y="200" width="220" height="50" rx="8" fill="#151d28" stroke="#233040"/>
+    <text x="745" y="230" text-anchor="middle" fill="#e7edf3" font-size="11">MaintenanceStateAgent</text>
+
+    <rect x="865" y="200" width="280" height="50" rx="8" fill="#1a1410" stroke="#ff4757"/>
+    <text x="1005" y="230" text-anchor="middle" fill="#ff4757" font-size="12" font-weight="bold">RiskFusionAgent (decision layer)</text>
+
+    <text x="890" y="295" text-anchor="middle" fill="#7c8b9b" font-size="11">Outputs: compound-risk score · lead time · confidence</text>
+  </g>
+
+  <!-- Outputs Row -->
+  <g>
+    <rect x="40" y="380" width="260" height="150" rx="10" fill="#111720" stroke="#2ee6a8"/>
+    <text x="170" y="405" text-anchor="middle" fill="#2ee6a8" font-size="13" font-weight="bold">Geospatial Heatmap</text>
+    <text x="55" y="435" fill="#e7edf3" font-size="11">Plant layout, dynamic risk zones,</text>
+    <text x="55" y="453" fill="#e7edf3" font-size="11">worker positions, permit overlap</text>
+
+    <rect x="330" y="380" width="260" height="150" rx="10" fill="#111720" stroke="#2ee6a8"/>
+    <text x="460" y="405" text-anchor="middle" fill="#2ee6a8" font-size="13" font-weight="bold">Permit Intelligence</text>
+    <text x="345" y="435" fill="#e7edf3" font-size="11">Cross-check active permits vs.</text>
+    <text x="345" y="453" fill="#e7edf3" font-size="11">live zone conditions; auto-flag</text>
+
+    <rect x="620" y="380" width="260" height="150" rx="10" fill="#111720" stroke="#2ee6a8"/>
+    <text x="750" y="405" text-anchor="middle" fill="#2ee6a8" font-size="13" font-weight="bold">Incident Pattern RAG</text>
+    <text x="635" y="435" fill="#e7edf3" font-size="11">Retrieval over near-miss +</text>
+    <text x="635" y="453" fill="#e7edf3" font-size="11">OISD/DGMS/Factory Act corpus</text>
+
+    <rect x="910" y="380" width="250" height="150" rx="10" fill="#111720" stroke="#2ee6a8"/>
+    <text x="1035" y="405" text-anchor="middle" fill="#2ee6a8" font-size="13" font-weight="bold">Emergency Orchestrator</text>
+    <text x="925" y="435" fill="#e7edf3" font-size="11">Evacuation, multi-channel alert,</text>
+    <text x="925" y="453" fill="#e7edf3" font-size="11">evidence capture, AI report draft</text>
+  </g>
+
+  <!-- Compliance row -->
+  <g>
+    <rect x="40" y="570" width="1120" height="120" rx="10" fill="#111720" stroke="#233040"/>
+    <text x="600" y="600" text-anchor="middle" fill="#ffb020" font-size="13" font-weight="bold">Quality &amp; Compliance Audit Agent</text>
+    <text x="60" y="630" fill="#e7edf3" font-size="12">Continuously checks procedures, inspection records, and statutory documentation against OISD / DGMS / Factory Act standards</text>
+    <text x="60" y="655" fill="#7c8b9b" font-size="11">→ flags deviations before audits · generates corrective action workflows · feeds compliance score back into Facility Risk Score</text>
+  </g>
+
+  <!-- Connector arrows -->
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#7c8b9b"/>
+    </marker>
+  </defs>
+  <line x1="260" y1="190" x2="328" y2="190" stroke="#7c8b9b" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="550" y1="190" x2="618" y2="190" stroke="#7c8b9b" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="890" y1="320" x2="890" y2="345" stroke="#7c8b9b" stroke-width="2"/>
+  <line x1="170" y1="345" x2="890" y2="345" stroke="#7c8b9b" stroke-width="2"/>
+  <line x1="170" y1="345" x2="170" y2="378" stroke="#7c8b9b" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="460" y1="345" x2="460" y2="378" stroke="#7c8b9b" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="750" y1="345" x2="750" y2="378" stroke="#7c8b9b" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="1035" y1="345" x2="1035" y2="378" stroke="#7c8b9b" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="600" y1="530" x2="600" y2="568" stroke="#7c8b9b" stroke-width="2" marker-end="url(#arrow)"/>
+</svg>
